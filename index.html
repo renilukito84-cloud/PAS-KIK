@@ -621,328 +621,748 @@
     // =========================================================================
     // 2. BANK SOAL & TANTANGAN 5 LEVEL (KONTEKS TKJ / STARTUP IT)
     // =========================================================================
-    const GAME_LEVELS = [
+   const GAME_LEVELS = [
+  {
+    level: 1,
+    title: "Gerbang Cashflow & Mentalitas Wirausaha",
+    topic: "Cashflow Quadrant (Robert T. Kiyosaki) & Karakter Pengusaha IT",
+    summaryDesc: "Kamu berhasil memetakan perbedaan kuadran penghasilan serta menanamkan karakter tangguh seorang technopreneur TKJ!",
+    questions: [
       {
-        level: 1,
-        title: "Gerbang Cashflow & Mentalitas Wirausaha",
-        topic: "Cashflow Quadrant (Robert T. Kiyosaki) & Karakter Pengusaha IT",
-        summaryDesc: "Kamu berhasil memetakan perbedaan kuadran penghasilan serta menanamkan karakter tangguh seorang technopreneur TKJ!",
-        questions: [
-          {
-            type: "choice",
-            badge: "CASHFLOW QUADRANT • KASUS 1",
-            context: "Budi adalah alumni SMK TKJ yang bekerja sebagai Network Administrator tetap di sebuah perusahaan ISP dengan gaji bulanan tetap dan jam kerja 08.00–17.00.",
-            prompt: "Berdasarkan konsep Cashflow Quadrant Robert T. Kiyosaki, posisi Budi berada pada kuadran...",
-            options: [
-              { id: "E", label: "E (Employee)", desc: "Bekerja untuk orang lain/perusahaan dan menukar waktu dengan gaji." },
-              { id: "S", label: "S (Self-Employed)", desc: "Memiliki pekerjaan sendiri sebagai freelancer/teknisi panggilan mandiri." },
-              { id: "B", label: "B (Business Owner)", desc: "Memiliki sistem bisnis dan tim karyawan yang bekerja untuknya." },
-              { id: "I", label: "I (Investor)", desc: "Menginvestasikan modal agar uang bekerja menghasilkan pasif income." }
-            ],
-            correct: "E",
-            explanation: "Tepat! Karyawan tetap yang menerima gaji bulanan dari perusahaan berada di kuadran E (Employee)."
-          },
-          {
-            type: "choice",
-            badge: "CASHFLOW QUADRANT • KASUS 2",
-            context: "Siti membuka jasa servis laptop dan instalasi Wi-Fi rumahan secara mandiri. Jika Siti sakit dan tidak turun ke lapangan, maka penghasilannya hari itu terhenti.",
-            prompt: "Kondisi usaha Siti mencerminkan ciri utama dari kuadran...",
-            options: [
-              { id: "E", label: "E (Employee)", desc: "Karyawan yang terikat kontrak kerja perusahaan." },
-              { id: "S", label: "S (Self-Employed)", desc: "Bos bagi dirinya sendiri; penghasilan bergantung penuh pada kehadiran fisiknya." },
-              { id: "B", label: "B (Business Owner)", desc: "Bisnis berjalan otomatis melalui sistem dan manajemen tim." },
-              { id: "I", label: "I (Investor)", desc: "Memperoleh dividen dari kepemilikan saham startup." }
-            ],
-            correct: "S",
-            explanation: "Benar! Pada kuadran S (Self-Employed), Anda 'memiliki pekerjaan', sehingga jika Anda berhenti bekerja, arus kas ikut berhenti."
-          },
-          {
-            type: "choice",
-            badge: "CASHFLOW QUADRANT • KASUS 3",
-            context: "Raka mendirikan PT Nusantara Fiberindo yang mempekerjakan 25 teknisi jaringan, tim marketing, dan sistem billing otomatis sehingga perusahaan tetap menghasilkan profit meski Raka sedang cuti.",
-            prompt: "Transformasi Raka menunjukkan keberhasilan berpindah ke kuadran...",
-            options: [
-              { id: "E", label: "E (Employee)", desc: "Pegawai manajerial tingkat menengah." },
-              { id: "S", label: "S (Self-Employed)", desc: "Konsultan IT independen." },
-              { id: "B", label: "B (Business Owner)", desc: "Pemilik sistem bisnis berskala tim yang bekerja untuknya." },
-              { id: "I", label: "I (Investor)", desc: "Pemodal pasif tanpa operasional." }
-            ],
-            correct: "B",
-            explanation: "Luar biasa! Kuadran B (Business Owner) ditandai oleh adanya sistem dan tim yang membuat bisnis tetap berjalan tanpa ketergantungan mutlak pada pemilik."
-          },
-          {
-            type: "choice",
-            badge: "KARAKTER WIRAUSAHAWAN IT",
-            context: "Saat proyek instalasi jaringan CCTV dan hotspot di sebuah sekolah mengalami kendala interferensi sinyal dan keterlambatan pengiriman perangkat router, seorang wirausaha TKJ tidak menyerah melainkan mencari jalur frekuensi alternatif dan berkomunikasi transparan dengan klien.",
-            prompt: "Karakter utama wirausahawan yang ditunjukkan pada studi kasus tersebut adalah...",
-            options: [
-              { id: "A", label: "Pesimis & Menghindari Risiko", desc: "Membatalkan kontrak sepihak agar tidak rugi." },
-              { id: "B", label: "Resiliensi (Pantang Menyerah) & Problem Solver", desc: "Tangguh menghadapi hambatan teknis dan berorientasi solusi." },
-              { id: "C", label: "Konformis & Menunggu Perintah", desc: "Hanya bekerja jika ada instruksi atasan." },
-              { id: "D", label: "Spekulatif Tanpa Perhitungan", desc: "Mengganti alat asal-asalan tanpa analisis teknis." }
-            ],
-            correct: "B",
-            explanation: "Tepat sekali! Resiliensi (daya tahan menghadapi masalah) dan kemampuan problem solving adalah kunci karakter pengusaha IT sukses."
-          }
-        ]
+        type: "choice",
+        badge: "CASHFLOW QUADRANT • KASUS 1",
+        context: "Budi adalah alumni SMK TKJ yang bekerja sebagai Network Administrator tetap di sebuah perusahaan ISP dengan gaji bulanan tetap dan jam kerja 08.00–17.00.",
+        prompt: "Berdasarkan konsep Cashflow Quadrant Robert T. Kiyosaki, posisi Budi berada pada kuadran...",
+        options: [
+          { id: "E", label: "E (Employee)", desc: "Bekerja untuk orang lain/perusahaan dan menukar waktu dengan gaji." },
+          { id: "S", label: "S (Self-Employed)", desc: "Memiliki pekerjaan sendiri sebagai freelancer/teknisi panggilan mandiri." },
+          { id: "B", label: "B (Business Owner)", desc: "Memiliki sistem bisnis dan tim karyawan yang bekerja untuknya." },
+          { id: "I", label: "I (Investor)", desc: "Menginvestasikan modal agar uang bekerja menghasilkan pasif income." }
+        ],
+        correct: "E",
+        explanation: "Tepat! Karyawan tetap yang menerima gaji bulanan dari perusahaan berada di kuadran E (Employee)."
       },
       {
-        level: 2,
-        title: "Radar Peluang Usaha Internal & Eksternal Sekolah",
-        topic: "Membaca Peluang Usaha Lingkungan Internal & Eksternal SMK",
-        summaryDesc: "Radar bisnismu tajam! Kamu mampu membedakan sumber peluang internal sekolah dan eksternal masyarakat sekitar.",
-        questions: [
-          {
-            type: "choice",
-            badge: "RADAR INTERNAL SEKOLAH",
-            context: "Di lingkungan internal SMK, banyak guru dan siswa kelas XII yang sering mengalami kendala laptop lemot saat mengerjakan tugas akhir, serta butuh jasa cetak laporan dan instalasi software edukasi cepat di area sekolah.",
-            prompt: "Peluang usaha berbasis kompetensi TKJ yang paling tepat memanfaatkan sumber daya INTERNAL sekolah adalah...",
-            options: [
-              { id: "A", label: "Klinik IT & Maintenance Laptop Warga Sekolah", desc: "Layanan servis ringan, upgrade SSD/RAM, dan instalasi OS di unit produksi/koperasi siswa." },
-              { id: "B", label: "Membangun Menara BTS Seluler Nasional", desc: "Membutuhkan izin frekuensi komersial dan modal miliaran rupiah." },
-              { id: "C", label: "Jasa Ekspor Komponen Server ke Luar Negeri", desc: "Tidak menjawab kebutuhan mendesak warga sekolah." },
-              { id: "D", label: "Membuka Toko Sembako di Depan Gerbang", desc: "Tidak relevan dengan kompetensi keahlian TKJ." }
-            ],
-            correct: "A",
-            explanation: "Benar! Memanfaatkan lab/unit produksi sekolah untuk membuka Klinik IT bagi guru dan siswa adalah contoh membaca peluang internal yang tepat."
-          },
-          {
-            type: "choice",
-            badge: "RADAR EKSTERNAL SEKOLAH",
-            context: "Di sekitar radius 2 km dari sekolah terdapat puluhan kios UMKM kuliner dan toko kelontong yang belum memiliki sistem kasir digital (POS), Wi-Fi pelanggan, maupun kamera pengawas (CCTV) terintegrasi HP.",
-            prompt: "Faktor pendorong munculnya peluang usaha tersebut berasal dari lingkungan...",
-            options: [
-              { id: "A", label: "Internal — Keterbatasan fasilitas ruang guru", desc: "Berasal dari dalam manajemen sekolah." },
-              { id: "B", label: "Eksternal — Kebutuhan digitalisasi UMKM & keamanan lingkungan sekitar", desc: "Peluang pasar dari masyarakat/pelaku usaha di luar sekolah." },
-              { id: "C", label: "Internal — Kelebihan stok kabel UTP di gudang sekolah", desc: "Hanya melihat aset internal tanpa melihat pasar." },
-              { id: "D", label: "Eksternal — Penurunan minat belanja masyarakat", desc: "Bukan merupakan peluang solusi teknologi." }
-            ],
-            correct: "B",
-            explanation: "Tepat! Kebutuhan UMKM sekitar akan jaringan Wi-Fi, kasir digital, dan CCTV merupakan peluang usaha dari faktor eksternal sekolah."
-          },
-          {
-            type: "choice",
-            badge: "ANALISIS SUMBER PELUANG",
-            context: "OSIS dan panitia kegiatan sekolah sering mengadakan turnamen e-sport antar kelas dan seminar hybrid yang membutuhkan jaringan lokal (LAN) stabil dengan manajemen bandwidth Mikrotik agar tidak lag.",
-            prompt: "Strategi menangkap peluang usaha dari event rutin internal sekolah tersebut adalah...",
-            options: [
-              { id: "A", label: "Menawarkan Paket Sewa & Manajemen Jaringan Event (Event Net-Support)", desc: "Menyediakan router Mikrotik, kabel LAN, dan teknisi standby selama acara." },
-              { id: "B", label: "Menjual Voucher Pulsa Elektrik", desc: "Tidak mengatasi kebutuhan jaringan lokal berkecepatan tinggi untuk event." },
-              { id: "C", label: "Menyewakan Gedung Olahraga", desc: "Bukan kompetensi inti jurusan TKJ." },
-              { id: "D", label: "Membuat Aplikasi Perbankan Syariah", desc: "Terlalu kompleks dan tidak sesuai dengan kebutuhan acara." }
-            ],
-            correct: "A",
-            explanation: "Cerdas! Jasa penyewaan dan manajemen jaringan event sekolah memanfaatkan keahlian Mikrotik siswa TKJ secara langsung."
-          },
-          {
-            type: "choice",
-            badge: "EVALUASI TREN EKSTERNAL",
-            context: "Banyak perumahan baru tumbuh di sekitar wilayah sekolah dengan penghuni pekerja remote (WFH) yang mengeluhkan sinyal Wi-Fi lantai 2 sering putus (dead zone).",
-            prompt: "Solusi produk/jasa TKJ yang paling potensial ditawarkan kepada warga perumahan tersebut adalah...",
-            options: [
-              { id: "A", label: "Jasa Perbaikan Mesin Cuci & Kulkas", desc: "Di luar bidang keahlian jaringan komputer." },
-              { id: "B", label: "Jasa Survei Sinyal & Instalasi Mesh Wi-Fi / Access Point", desc: "Menghilangkan dead zone dengan penempatan AP dan konfigurasi roaming yang tepat." },
-              { id: "C", label: "Jasa Pembuatan Akta Tanah", desc: "Layanan legal yang tidak terkait teknologi jaringan." },
-              { id: "D", label: "Penjualan CD/DVD Kosong", desc: "Teknologi usang yang sudah ditinggalkan pasar." }
-            ],
-            correct: "B",
-            explanation: "Sangat tepat! Masalah dead zone pada rumah bertingkat adalah peluang emas bagi teknisi TKJ untuk menawarkan instalasi Mesh Wi-Fi/Access Point."
-          }
-        ]
+        type: "choice",
+        badge: "CASHFLOW QUADRANT • KASUS 2",
+        context: "Siti membuka jasa servis laptop dan instalasi Wi-Fi rumahan secara mandiri. Jika Siti sakit dan tidak turun ke lapangan, maka penghasilannya hari itu terhenti.",
+        prompt: "Kondisi usaha Siti mencerminkan ciri utama dari kuadran...",
+        options: [
+          { id: "E", label: "E (Employee)", desc: "Karyawan yang terikat kontrak kerja perusahaan." },
+          { id: "S", label: "S (Self-Employed)", desc: "Bos bagi dirinya sendiri; penghasilan bergantung penuh pada kehadiran fisiknya." },
+          { id: "B", label: "B (Business Owner)", desc: "Bisnis berjalan otomatis melalui sistem dan manajemen tim." },
+          { id: "I", label: "I (Investor)", desc: "Memperoleh dividen dari kepemilikan saham startup." }
+        ],
+        correct: "S",
+        explanation: "Benar! Pada kuadran S (Self-Employed), Anda 'memiliki pekerjaan', sehingga jika Anda berhenti bekerja, arus kas ikut berhenti."
       },
       {
-        level: 3,
-        title: "Inkubator Peluang Usaha Potensial TKJ",
-        topic: "Menyeleksi & Memvalidasi Peluang Usaha yang Layak (Feasible)",
-        summaryDesc: "Selamat! Kamu lolos tahap inkubasi bisnis karena mampu menyaring ide usaha yang realistis, menguntungkan, dan sesuai kompetensi TKJ.",
-        questions: [
-          {
-            type: "choice",
-            badge: "INKUBATOR BISNIS • SELEKSI IDE",
-            context: "Tim siswa kelas XI TKJ memiliki modal awal Rp1.500.000, peralatan crimping, LAN tester, dan keahlian konfigurasi Mikrotik serta perakitan PC. Mereka ingin memilih satu ide bisnis yang paling cepat menghasilkan arus kas positif.",
-            prompt: "Manakah ide usaha yang paling POTENSIAL dan LAYAK (feasible) dijalankan segera oleh tim tersebut?",
-            options: [
-              { id: "A", label: "Membangun Data Center Tier-4 Mandiri", desc: "Membutuhkan investasi puluhan miliar dan sertifikasi infrastruktur tinggi." },
-              { id: "B", label: "Jasa Instalasi Jaringan SOHO, Crimping Kabel, & Rakit PC Custom", desc: "Modal sesuai, alat sudah tersedia, dan permintaan pasar lokal tinggi." },
-              { id: "C", label: "Memproduksi Chipset Prosesor Lokal", desc: "Membutuhkan pabrik semikonduktor berteknologi tinggi." },
-              { id: "D", label: "Membuka Jasa Rental PS1 Klasik", desc: "Tidak relevan dengan kompetensi jaringan dan tren pasar." }
-            ],
-            correct: "B",
-            explanation: "Tepat! Peluang usaha potensial harus selaras dengan modal yang dimiliki, ketersediaan alat/keahlian, serta kebutuhan nyata pasar."
-          },
-          {
-            type: "choice",
-            badge: "VALIDASI PASAR & NILAI TAMBAH",
-            context: "Di sebuah kecamatan sudah ada 3 toko komputer yang menjual perangkat keras. Agar startup siswa TKJ mampu bersaing dan menarik pelanggan, diperlukan diferensiasi (nilai tambah).",
-            prompt: "Strategi diferensiasi paling efektif bagi usaha jasa jaringan pemula adalah...",
-            options: [
-              { id: "A", label: "Menjual barang dengan harga di bawah harga beli agar cepat laku", desc: "Menyebabkan kerugian finansial dan bisnis bangkrut." },
-              { id: "B", label: "Layanan Konsultasi Gratis, Garansi Konfigurasi 30 Hari, & Respon Cepat", desc: "Memberikan rasa aman dan pendampingan teknis yang jarang diberikan toko biasa." },
-              { id: "C", label: "Meniru persis spanduk dan nama toko pesaing", desc: "Melanggar etika bisnis dan tidak menciptakan keunikan." },
-              { id: "D", label: "Membuka toko hanya 2 jam sehari tanpa kontak WhatsApp", desc: "Menghambat akses pelanggan untuk memesan layanan." }
-            ],
-            correct: "B",
-            explanation: "Benar! Garansi layanan, konsultasi gratis, dan respon cepat adalah nilai tambah utama dalam bisnis jasa IT."
-          },
-          {
-            type: "choice",
-            badge: "ANALISIS RISIKO & KELAYAKAN",
-            context: "Seorang siswa ingin membuka usaha jasa pembuatan website profil sekolah dan UMKM menggunakan CMS & cloud hosting murah, namun ia belum mahir membuat desain grafis logo.",
-            prompt: "Langkah paling bijak agar peluang usaha tersebut tetap berjalan optimal adalah...",
-            options: [
-              { id: "A", label: "Membatalkan seluruh rencana usaha selamanya", desc: "Terlalu cepat menyerah sebelum mencari solusi kolaborasi." },
-              { id: "B", label: "Berkolaborasi dengan siswa jurusan DKV/Multimedia sebagai mitra desain", desc: "Menutup kelemahan teknis melalui kemitraan lintas keahlian." },
-              { id: "C", label: "Mengambil logo milik perusahaan lain dari internet tanpa izin", desc: "Melanggar hak cipta dan merusak reputasi bisnis." },
-              { id: "D", label: "Menyerahkan website tanpa logo dan tampilan berantakan", desc: "Menurunkan kepuasan pelanggan." }
-            ],
-            correct: "B",
-            explanation: "Kolaborasi lintas keahlian (misal TKJ dengan DKV) adalah praktik cerdas dalam inkubasi startup untuk melengkapi kompetensi tim."
-          },
-          {
-            type: "choice",
-            badge: "INDIKATOR PELUANG POTENSIAL",
-            context: "Dalam menilai apakah sebuah peluang usaha layak dieksekusi, wirausahawan perlu mengevaluasi aspek permintaan pasar, margin keuntungan, dan keberlanjutan (sustainability).",
-            prompt: "Manakah ciri peluang usaha bidang TKJ yang memiliki keberlanjutan jangka panjang (recurring revenue)?",
-            options: [
-              { id: "A", label: "Kontrak Maintenance Jaringan & Monitoring CCTV Bulanan untuk Kantor/Sekolah", desc: "Menghasilkan pendapatan berulang setiap bulan melalui layanan pemeliharaan berkala." },
-              { id: "B", label: "Menjual satu kali kabel LAN bekas tanpa layanan lanjutan", desc: "Transaksi putus satu kali dengan margin sangat kecil." },
-              { id: "C", label: "Jasa instalasi aplikasi bajakan untuk laptop mahasiswa", desc: "Ilegal dan berisiko hukum tinggi." },
-              { id: "D", label: "Menjual casing HP musiman", desc: "Bergantung pada tren sesaat dan bukan kompetensi inti TKJ." }
-            ],
-            correct: "A",
-            explanation: "Luar biasa! Layanan kontrak maintenance berkala menciptakan pendapatan berulang (recurring revenue) yang menjaga stabilitas kas perusahaan."
-          }
-        ]
+        type: "choice",
+        badge: "CASHFLOW QUADRANT • KASUS 3",
+        context: "Raka mendirikan PT Nusantara Fiberindo yang mempekerjakan 25 teknisi jaringan, tim marketing, dan sistem billing otomatis sehingga perusahaan tetap menghasilkan profit meski Raka sedang cuti.",
+        prompt: "Transformasi Raka menunjukkan keberhasilan berpindah ke kuadran...",
+        options: [
+          { id: "E", label: "E (Employee)", desc: "Pegawai manajerial tingkat menengah." },
+          { id: "S", label: "S (Self-Employed)", desc: "Konsultan IT independen." },
+          { id: "B", label: "B (Business Owner)", desc: "Pemilik sistem bisnis berskala tim yang bekerja untuknya." },
+          { id: "I", label: "I (Investor)", desc: "Pemodal pasif tanpa operasional." }
+        ],
+        correct: "B",
+        explanation: "Luar biasa! Kuadran B (Business Owner) ditandai oleh adanya sistem dan tim yang membuat bisnis tetap berjalan tanpa ketergantungan mutlak pada pemilik."
       },
       {
-        level: 4,
-        title: "Matriks Strategi SWOT & Inovasi SCAMPER",
-        topic: "Analisis SWOT & Teknik Modifikasi Inovasi SCAMPER",
-        summaryDesc: "Analisis strategismu tajam! Kamu mampu memetakan matriks SWOT dan menerapkan inovasi SCAMPER pada produk/jasa TKJ.",
-        questions: [
-          {
-            type: "choice",
-            badge: "MATRIKS ANALISIS SWOT • INTERNAL",
-            context: "Dalam menyusun rencana bisnis 'NetGuard IT Solution', tim mencatat bahwa mereka memiliki sertifikasi kompetensi Mikrotik MTCNA dan peralatan fiber optic lengkap, namun belum memiliki ruko fisik di jalan utama.",
-            prompt: "Dalam matriks SWOT, sertifikasi MTCNA dan peralatan lengkap dikategorikan sebagai...",
-            options: [
-              { id: "S", label: "Strength (Kekuatan)", desc: "Faktor keunggulan internal yang dimiliki oleh tim/perusahaan." },
-              { id: "W", label: "Weakness (Kelemahan)", desc: "Keterbatasan internal (seperti belum adanya ruko fisik)." },
-              { id: "O", label: "Opportunity (Peluang)", desc: "Faktor eksternal yang menguntungkan dari luar perusahaan." },
-              { id: "T", label: "Threat (Ancaman)", desc: "Faktor eksternal yang dapat menghambat bisnis." }
-            ],
-            correct: "S",
-            explanation: "Tepat! Keahlian bersertifikat dan kelengkapan alat adalah keunggulan internal sehingga masuk dalam kuadran Strength (S)."
-          },
-          {
-            type: "choice",
-            badge: "MATRIKS ANALISIS SWOT • EKSTERNAL",
-            context: "Munculnya penyedia layanan internet (ISP) besar yang menawarkan paket gratis instalasi router dan munculnya perang harga antar teknisi freelance di media sosial menjadi tantangan serius bagi startup siswa.",
-            prompt: "Faktor eksternal berupa munculnya pesaing besar dan perang harga tersebut masuk ke dalam kuadran...",
-            options: [
-              { id: "S", label: "Strength (Kekuatan)", desc: "Aset positif dari dalam organisasi." },
-              { id: "W", label: "Weakness (Kelemahan)", desc: "Kekurangan internal perusahaan." },
-              { id: "O", label: "Opportunity (Peluang)", desc: "Tren pasar eksternal yang mendukung pertumbuhan." },
-              { id: "T", label: "Threat (Ancaman)", desc: "Tantangan/risiko dari lingkungan eksternal yang dapat mengancam pangsa pasar." }
-            ],
-            correct: "T",
-            explanation: "Benar! Kompetitor agresif dan perang harga berasal dari luar perusahaan dan berpotensi mengancam bisnis, sehingga disebut Threat (T)."
-          },
-          {
-            type: "choice",
-            badge: "INOVASI SCAMPER • KASUS 1",
-            context: "Sebuah tim TKJ menggabungkan (mengombinasikan) fungsi Router Wi-Fi, Mini Server Cloud Lokal (NAS), dan sistem absensi RFID siswa ke dalam satu kotak perangkat pintar hemat daya untuk kelas.",
-            prompt: "Teknik inovasi SCAMPER yang diterapkan dalam pengembangan produk tersebut adalah...",
-            options: [
-              { id: "S", label: "Substitute (Mengganti)", desc: "Mengganti bahan baku kabel tembaga menjadi serat optik." },
-              { id: "C", label: "Combine (Mengombinasikan)", desc: "Menggabungkan beberapa fungsi perangkat berbeda menjadi satu solusi terpadu." },
-              { id: "E", label: "Eliminate (Menghilangkan)", desc: "Menghapus fitur yang tidak diperlukan pelanggan." },
-              { id: "R", label: "Reverse (Membalikkan)", desc: "Membalik urutan alur proses layanan." }
-            ],
-            correct: "C",
-            explanation: "Cerdas! Menggabungkan router, mini NAS, dan RFID menjadi satu perangkat multifungsi adalah penerapan teknik Combine (C)."
-          },
-          {
-            type: "choice",
-            badge: "INOVASI SCAMPER • KASUS 2",
-            context: "Biasanya pelanggan harus membawa PC/laptop yang rusak ke tempat servis dan menunggu berhari-hari. Startup siswa TKJ membalik alur layanan tersebut menjadi sistem 'Remote Troubleshooting via AnyDesk/SSH & Layanan Jemput Antar Teknisi' dalam 1 jam.",
-            prompt: "Perubahan alur proses layanan dari 'pelanggan datang ke toko' menjadi 'teknisi/sistem mendatangi pelanggan secara remote' merupakan penerapan teknik SCAMPER...",
-            options: [
-              { id: "P", label: "Put to another use", desc: "Menggunakan komponen bekas untuk fungsi baru." },
-              { id: "E", label: "Eliminate", desc: "Menghilangkan garansi produk." },
-              { id: "R", label: "Reverse / Rearrange (Membalikkan Alur)", desc: "Mengubah urutan/pola distribusi layanan konvensional menjadi lebih praktis." },
-              { id: "M", label: "Modify", desc: "Hanya mengubah warna casing perangkat." }
-            ],
-            correct: "R",
-            explanation: "Sangat tepat! Membalik alur transaksi konvensional menjadi remote & jemput-antar merupakan inovasi Reverse/Rearrange dalam SCAMPER."
-          }
-        ]
+        type: "choice",
+        badge: "CASHFLOW QUADRANT • KASUS 4",
+        context: "Setelah sukses dengan bisnis IT-nya, Dimas menanamkan modal ke beberapa startup SaaS dan obligasi pemerintah sehingga menerima dividen serta imbal hasil rutin setiap kuartal.",
+        prompt: "Sumber penghasilan utama Dimas saat ini berasal dari kuadran...",
+        options: [
+          { id: "E", label: "E (Employee)", desc: "Mengandalkan upah lembur dan gaji bulanan." },
+          { id: "S", label: "S (Self-Employed)", desc: "Menjual jasa konsultasi per jam secara langsung." },
+          { id: "B", label: "B (Business Owner)", desc: "Mengelola operasional harian perusahaan." },
+          { id: "I", label: "I (Investor)", desc: "Uang bekerja menghasilkan uang (passive income dari aset/modal)." }
+        ],
+        correct: "I",
+        explanation: "Tepat sekali! Kuadran I (Investor) adalah level di mana modal/aset menghasilkan arus kas pasif."
       },
       {
-        level: 5,
-        title: "Final Boss: Blueprint Business Model Canvas (BMC)",
-        topic: "Merancang 9 Blok Business Model Canvas Startup TKJ",
-        summaryDesc: "LUAR BIASA! Kamu telah menamatkan seluruh 5 Level Cyber-Startup Quest dan merancang Blueprint BMC dengan sempurna!",
-        questions: [
-          {
-            type: "choice",
-            badge: "BMC BLOCK • VALUE & SEGMENT",
-            context: "Startup 'CloudKantin & Wi-Fi Sekolah' menawarkan keunggulan utama berupa 'Internet sekolah stabil anti-lag dengan sistem voucher digital otomatis dan filter konten aman untuk pembelajaran'.",
-            prompt: "Pernyataan keunggulan nilai yang ditawarkan kepada pelanggan tersebut menempati blok BMC...",
-            options: [
-              { id: "VP", label: "Value Propositions (Proposisi Nilai)", desc: "Keunikan dan manfaat solusi yang memecahkan masalah pelanggan." },
-              { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Rincian pengeluaran operasional dan pembelian bandwidth." },
-              { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Pihak eksternal seperti vendor ISP." },
-              { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Perangkat router dan server." }
-            ],
-            correct: "VP",
-            explanation: "Tepat! Value Propositions menjelaskan nilai manfaat dan keunggulan solusi yang membuat pelanggan memilih layanan kita."
-          },
-          {
-            type: "choice",
-            badge: "BMC BLOCK • CHANNELS & RELATIONSHIP",
-            context: "Untuk menjangkau pelanggan sekolah, kantor, dan UMKM sekitar, tim memasarkan jasa instalasi jaringan melalui Instagram Reels portofolio proyek, WhatsApp Business katalog, dan demo langsung ke kepala sekolah.",
-            prompt: "Media atau saluran yang digunakan untuk menyampaikan informasi dan layanan kepada pelanggan disebut blok...",
-            options: [
-              { id: "CH", label: "Channels (Saluran)", desc: "Jalur komunikasi, distribusi, dan penjualan kepada segmen pelanggan." },
-              { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Sumber pemasukan uang tunai dari pelanggan." },
-              { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Kegiatan teknis crimping dan konfigurasi." },
-              { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Biaya transportasi dan alat kerja." }
-            ],
-            correct: "CH",
-            explanation: "Benar! Channels adalah jembatan penghubung antara Value Propositions perusahaan dengan Customer Segments."
-          },
-          {
-            type: "choice",
-            badge: "BMC BLOCK • KEY PARTNERSHIPS & RESOURCES",
-            context: "Dalam menjalankan bisnis jasa instalasi fiber optic dan CCTV, startup siswa bekerja sama dengan distributor resmi kabel/kamera untuk mendapatkan harga grosir serta menggandeng ISP lokal.",
-            prompt: "Distributor perangkat keras dan ISP lokal dalam kanvas model bisnis dikelompokkan ke dalam blok...",
-            options: [
-              { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Jaringan pemasok dan mitra strategis yang mendukung kelancaran bisnis." },
-              { id: "CR", label: "Customer Relationships (Hubungan Pelanggan)", desc: "Layanan purna jual dan grup support pelanggan." },
-              { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Penjualan paket instalasi." },
-              { id: "SEG", label: "Customer Segments (Segmen Pelanggan)", desc: "Target pasar pengguna jasa." }
-            ],
-            correct: "KP",
-            explanation: "Sangat tepat! Pemasok perangkat dan ISP mitra termasuk dalam Key Partnerships yang memperkuat rantai pasok bisnis."
-          },
-          {
-            type: "choice",
-            badge: "BMC BLOCK • REVENUE & COST",
-            context: "Startup mendapatkan pemasukan dari biaya jasa instalasi jaringan awal, penjualan paket langganan maintenance bulanan, dan komisi penjualan perangkat keras router.",
-            prompt: "Ketiga sumber pemasukan finansial tersebut dicatat pada blok BMC...",
-            options: [
-              { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Biaya gaji teknisi, kuota internet, dan pembelian kabel." },
-              { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Aliran kas masuk yang dihasilkan perusahaan dari setiap segmen pelanggan." },
-              { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Aset fisik dan intelektual tim." },
-              { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Proses survei lokasi dan konfigurasi jaringan." }
-            ],
-            correct: "RS",
-            explanation: "Sempurna! Revenue Streams menggambarkan bagaimana bisnis menghasilkan uang dari nilai yang diberikan kepada pelanggan."
-          }
-        ]
+        type: "choice",
+        badge: "KARAKTER WIRAUSAHAWAN IT • 1",
+        context: "Saat proyek instalasi jaringan CCTV dan hotspot di sebuah sekolah mengalami kendala interferensi sinyal dan keterlambatan pengiriman perangkat router, seorang wirausaha TKJ tidak menyerah melainkan mencari jalur frekuensi alternatif dan berkomunikasi transparan dengan klien.",
+        prompt: "Karakter utama wirausahawan yang ditunjukkan pada studi kasus tersebut adalah...",
+        options: [
+          { id: "A", label: "Pesimis & Menghindari Risiko", desc: "Membatalkan kontrak sepihak agar tidak rugi." },
+          { id: "B", label: "Resiliensi (Pantang Menyerah) & Problem Solver", desc: "Tangguh menghadapi hambatan teknis dan berorientasi solusi." },
+          { id: "C", label: "Konformis & Menunggu Perintah", desc: "Hanya bekerja jika ada instruksi atasan." },
+          { id: "D", label: "Spekulatif Tanpa Perhitungan", desc: "Mengganti alat asal-asalan tanpa analisis teknik." }
+        ],
+        correct: "B",
+        explanation: "Tepat sekali! Resiliensi (daya tahan menghadapi masalah) dan kemampuan problem solving adalah kunci karakter pengusaha IT sukses."
+      },
+      {
+        type: "choice",
+        badge: "KARAKTER WIRAUSAHAWAN IT • 2",
+        context: "Teknologi jaringan berkembang sangat cepat dari Wi-Fi 5 ke Wi-Fi 7 serta otomasi cloud. Seorang pemilik usaha IT rutin mengikuti sertifikasi terbaru dan melatih timnya sebelum pesaing melakukannya.",
+        prompt: "Sikap tersebut mencerminkan ciri wirausaha menurut Bygrave, yaitu...",
+        options: [
+          { id: "A", label: "Dream & Doers (Visioner & Cepat Bertindak)", desc: "Melihat masa depan teknologi dan segera mengeksekusi peningkatan kompetensi." },
+          { id: "B", label: "Risk Averse (Anti Perubahan)", desc: "Bertahan dengan teknologi lama selama masih menyala." },
+          { id: "C", label: "Dependent (Bergantung pada Pihak Lain)", desc: "Menunggu aturan pemerintah sebelum belajar teknologi baru." },
+          { id: "D", label: "Consumptive (Konsumtif)", desc: "Membeli perangkat mahal hanya untuk gengsi." }
+        ],
+        correct: "A",
+        explanation: "Benar! Wirausahawan visioner (Dream) selalu mengantisipasi tren masa depan dan langsung bertindak (Doers) menyiapkan timnya."
+      },
+      {
+        type: "choice",
+        badge: "ANALISIS KUADRAN • KIRI VS KANAN",
+        context: "Dalam Cashflow Quadrant, sisi kiri terdiri dari kuadran E dan S, sedangkan sisi kanan terdiri dari kuadran B dan I.",
+        prompt: "Perbedaan paling mendasar antara sumber penghasilan kuadran sisi kiri (E & S) dengan sisi kanan (B & I) adalah...",
+        options: [
+          { id: "A", label: "Besarnya ijazah pendidikan formal", desc: "Sisi kanan hanya boleh diisi lulusan perguruan tinggi." },
+          { id: "B", label: "Active Income vs Passive/Leveraged Income", desc: "Sisi kiri menukar waktu/tenaga langsung, sedangkan sisi kanan memanfaatkan sistem dan modal." },
+          { id: "C", label: "Jenis bidang usaha teknologi", desc: "Sisi kiri khusus bidang jasa, sisi kanan khusus manufaktur." },
+          { id: "D", label: "Lokasi kantor operasional", desc: "Sisi kiri bekerja di desa, sisi kanan bekerja di ibu kota." }
+        ],
+        correct: "B",
+        explanation: "Sangat tepat! Sisi kiri mengandalkan waktu aktif individu, sedangkan sisi kanan mengandalkan daya ungkit (leverage) sistem dan modal."
+      },
+      {
+        type: "choice",
+        badge: "ETIKA & INTEGRITAS BISNIS IT",
+        context: "Sebuah klien perusahaan meminta teknisi TKJ memasang sistem operasi dan aplikasi perkantoran bajakan (crack) untuk 30 unit PC kantor agar menghemat anggaran.",
+        prompt: "Tindakan wirausahawan IT yang berintegritas dan profesional adalah...",
+        options: [
+          { id: "A", label: "Menyetujui demi mendapatkan proyek", desc: "Mengutamakan uang masuk tanpa peduli risiko hukum." },
+          { id: "B", label: "Menolak halus & menawarkan solusi legal/Open Source", desc: "Menjelaskan risiko keamanan malware/hukum serta menawarkan lisensi resmi atau Linux/LibreOffice." },
+          { id: "C", label: "Memasang software bajakan secara diam-diam", desc: "Tetap mengenakan tarif lisensi asli kepada klien." },
+          { id: "D", label: "Memarahi klien di depan umum", desc: "Menunjukkan sikap tidak ramah saat bernegosiasi." }
+        ],
+        correct: "B",
+        explanation: "Cerdas! Integritas menjaga reputasi jangka panjang; menawarkan opsi legal atau open-source membuktikan keahlian profesional TKJ."
+      },
+      {
+        type: "choice",
+        badge: "PENGAMBILAN RISIKO TERUKUR",
+        context: "Nadia ingin membuka toko komponen jaringan dan servis komputer. Sebelum menyewa ruko mahal selama 2 tahun, ia memulai dari garasi rumah dengan sistem pre-order stok dan promosi online.",
+        prompt: "Langkah Nadia menunjukkan karakter wirausahawan dalam hal...",
+        options: [
+          { id: "A", label: "Calculated Risk Taker (Pengambil Risiko Terukur)", desc: "Meminimalkan risiko kerugian modal awal sambil menguji respons pasar." },
+          { id: "B", label: "Gambler (Spekulan Nekat)", desc: "Mempertaruhkan seluruh tabungan tanpa validasi pasar." },
+          { id: "C", label: "Perfeksionis Berlebihan", desc: "Menunda usaha bertahun-tahun menunggu modal sempurna." },
+          { id: "D", label: "Pasif Menunggu Keberuntungan", desc: "Tidak melakukan upaya pemasaran sama sekali." }
+        ],
+        correct: "A",
+        explanation: "Tepat! Wirausahawan bukan penjudi nekat, melainkan pengambil risiko yang terukur dan bertahap."
+      },
+      {
+        type: "choice",
+        badge: "STUDI KASUS • JEBAKAN KUADRAN S",
+        context: "Arif adalah teknisi jaringan freelance (kuadran S) yang sangat laris hingga kewalahan menerima order seorang diri, namun ia enggan merekrut asisten karena merasa tidak ada orang lain yang secerdas dirinya.",
+        prompt: "Dampak jangka panjang yang paling mungkin dialami Arif jika mempertahankan pola pikir tersebut adalah...",
+        options: [
+          { id: "A", label: "Bisnis otomatis berubah menjadi korporasi besar", desc: "Omzet meningkat tanpa batas waktu." },
+          { id: "B", label: "Burnout (Kelelahan) & Kapasitas Penghasilan Mentok", desc: "Terbatas oleh 24 jam sehari sehingga tidak bisa menaikkan skala bisnis ke kuadran B." },
+          { id: "C", label: "Berubah otomatis menjadi kuadran Investor", desc: "Mendapat pasif income tanpa bekerja." },
+          { id: "D", label: "Biaya operasional menjadi nol rupiah", desc: "Tidak membutuhkan alat kerja lagi." }
+        ],
+        correct: "B",
+        explanation: "Analisis tajam! Hambatan terbesar orang di kuadran S menuju kuadran B adalah ketidakmauan mendelegasikan tugas dan membangun sistem."
       }
-    ];
+    ]
+  },
+  {
+    level: 2,
+    title: "Radar Peluang Usaha Internal & Eksternal Sekolah",
+    topic: "Membaca Peluang Usaha Lingkungan Internal & Eksternal SMK",
+    summaryDesc: "Radar bisnismu tajam! Kamu mampu membedakan sumber peluang internal sekolah dan eksternal masyarakat sekitar.",
+    questions: [
+      {
+        type: "choice",
+        badge: "RADAR INTERNAL SEKOLAH • 1",
+        context: "Di lingkungan internal SMK, banyak guru dan siswa kelas XII yang sering mengalami kendala laptop lemot saat mengerjakan tugas akhir, serta butuh jasa cetak laporan dan instalasi software edukasi cepat di area sekolah.",
+        prompt: "Peluang usaha berbasis kompetensi TKJ yang paling tepat memanfaatkan sumber daya INTERNAL sekolah adalah...",
+        options: [
+          { id: "A", label: "Klinik IT & Maintenance Laptop Warga Sekolah", desc: "Layanan servis ringan, upgrade SSD/RAM, dan instalasi OS di unit produksi/koperasi siswa." },
+          { id: "B", label: "Membangun Menara BTS Seluler Nasional", desc: "Membutuhkan izin frekuensi komersial dan modal miliaran rupiah." },
+          { id: "C", label: "Jasa Ekspor Komponen Server ke Luar Negeri", desc: "Tidak menjawab kebutuhan mendesak warga sekolah." },
+          { id: "D", label: "Membuka Toko Sembako di Depan Gerbang", desc: "Tidak relevan dengan kompetensi keahlian TKJ." }
+        ],
+        correct: "A",
+        explanation: "Benar! Memanfaatkan lab/unit produksi sekolah untuk membuka Klinik IT bagi guru dan siswa adalah contoh membaca peluang internal yang tepat."
+      },
+      {
+        type: "choice",
+        badge: "RADAR EKSTERNAL SEKOLAH • 1",
+        context: "Di sekitar radius 2 km dari sekolah terdapat puluhan kios UMKM kuliner dan toko kelontong yang belum memiliki sistem kasir digital (POS), Wi-Fi pelanggan, maupun kamera pengawas (CCTV) terintegrasi HP.",
+        prompt: "Faktor pendorong munculnya peluang usaha tersebut berasal dari lingkungan...",
+        options: [
+          { id: "A", label: "Internal — Keterbatasan fasilitas ruang guru", desc: "Berasal dari dalam manajemen sekolah." },
+          { id: "B", label: "Eksternal — Kebutuhan digitalisasi UMKM & keamanan lingkungan sekitar", desc: "Peluang pasar dari masyarakat/pelaku usaha di luar sekolah." },
+          { id: "C", label: "Internal — Kelebihan stok kabel UTP di gudang sekolah", desc: "Hanya melihat aset internal tanpa melihat pasar." },
+          { id: "D", label: "Eksternal — Penurunan minat belanja masyarakat", desc: "Bukan merupakan peluang solusi teknologi." }
+        ],
+        correct: "B",
+        explanation: "Tepat! Kebutuhan UMKM sekitar akan jaringan Wi-Fi, kasir digital, dan CCTV merupakan peluang usaha dari faktor eksternal sekolah."
+      },
+      {
+        type: "choice",
+        badge: "ANALISIS SUMBER PELUANG • 2",
+        context: "OSIS dan panitia kegiatan sekolah sering mengadakan turnamen e-sport antar kelas dan seminar hybrid yang membutuhkan jaringan lokal (LAN) stabil dengan manajemen bandwidth Mikrotik agar tidak lag.",
+        prompt: "Strategi menangkap peluang usaha dari event rutin internal sekolah tersebut adalah...",
+        options: [
+          { id: "A", label: "Menawarkan Paket Sewa & Manajemen Jaringan Event (Event Net-Support)", desc: "Menyediakan router Mikrotik, kabel LAN, dan teknisi standby selama acara." },
+          { id: "B", label: "Menjual Voucher Pulsa Elektrik", desc: "Tidak mengatasi kebutuhan jaringan lokal berkecepatan tinggi untuk event." },
+          { id: "C", label: "Menyewakan Gedung Olahraga", desc: "Bukan kompetensi inti jurusan TKJ." },
+          { id: "D", label: "Membuat Aplikasi Perbankan Syariah", desc: "Terlalu kompleks dan tidak sesuai dengan kebutuhan acara." }
+        ],
+        correct: "A",
+        explanation: "Cerdas! Jasa penyewaan dan manajemen jaringan event sekolah memanfaatkan keahlian Mikrotik siswa TKJ secara langsung."
+      },
+      {
+        type: "choice",
+        badge: "EVALUASI TREN EKSTERNAL • 2",
+        context: "Banyak perumahan baru tumbuh di sekitar wilayah sekolah dengan penghuni pekerja remote (WFH) yang mengeluhkan sinyal Wi-Fi lantai 2 sering putus (dead zone).",
+        prompt: "Solusi produk/jasa TKJ yang paling potensial ditawarkan kepada warga perumahan tersebut adalah...",
+        options: [
+          { id: "A", label: "Jasa Perbaikan Mesin Cuci & Kulkas", desc: "Di luar bidang keahlian jaringan komputer." },
+          { id: "B", label: "Jasa Survei Sinyal & Instalasi Mesh Wi-Fi / Access Point", desc: "Menghilangkan dead zone dengan penempatan AP dan konfigurasi roaming yang tepat." },
+          { id: "C", label: "Jasa Pembuatan Akta Tanah", desc: "Layanan legal yang tidak terkait teknologi jaringan." },
+          { id: "D", label: "Penjualan CD/DVD Kosong", desc: "Teknologi usang yang sudah ditinggalkan pasar." }
+        ],
+        correct: "B",
+        explanation: "Sangat tepat! Masalah dead zone pada rumah bertingkat adalah peluang emas bagi teknisi TKJ untuk menawarkan instalasi Mesh Wi-Fi/Access Point."
+      },
+      {
+        type: "choice",
+        badge: "FAKTOR INTERNAL • KEAHLIAN & HOBI",
+        context: "Sekelompok siswa XI TKJ sangat mahir merakit kabel fiber optik (splicing) dari hasil praktik di bengkel sekolah, sementara di desa sekitar mulai banyak ISP lokal membuka kemitraan RT/RW Net.",
+        prompt: "Peluang usaha yang lahir dari perpaduan faktor internal (keahlian) dan eksternal (mitra ISP) tersebut adalah...",
+        options: [
+          { id: "A", label: "Jasa Terminasi & Penyambungan Kabel Fiber Optik (Splicing) Subkontraktor", desc: "Membantu pemasangan ODP dan dropcore pelanggan ISP lokal." },
+          { id: "B", label: "Jasa Desain Baju Seragam Olahraga", desc: "Tidak memanfaatkan keahlian fiber optik." },
+          { id: "C", label: "Budidaya Ikan Lele Bioflok", desc: "Berada di luar bidang keahlian teknologi jaringan." },
+          { id: "D", label: "Jasa Pengiriman Paket Makanan", desc: "Tidak berkaitan dengan infrastruktur ISP." }
+        ],
+        correct: "A",
+        explanation: "Benar! Keahlian splicing fiber optik sangat dibutuhkan oleh ISP lokal maupun pengelola RT/RW Net di daerah."
+      },
+      {
+        type: "choice",
+        badge: "FAKTOR EKSTERNAL • PERUBAHAN KEBIJAKAN",
+        context: "Pemerintah mewajibkan seluruh sekolah dasar dan madrasah di kecamatan melaksanakan Asesmen Nasional Berbasis Komputer (ANBK) secara daring/semi-daring, namun banyak SD kekurangan teknisi jaringan.",
+        prompt: "Sumber peluang usaha yang muncul pada kasus di atas berasal dari faktor eksternal berupa...",
+        options: [
+          { id: "A", label: "Kebijakan/Regulasi Pemerintah & Kebutuhan Teknis Institusi", desc: "Aturan pelaksanaan ujian berbasis komputer menciptakan permintaan jasa kesiapan lab." },
+          { id: "B", label: "Hobi pribadi kepala sekolah", desc: "Bukan karena kegemaran individu." },
+          { id: "C", label: "Kelebihan anggaran listrik sekolah", desc: "Tidak berhubungan dengan kebutuhan lab komputer." },
+          { id: "D", label: "Penurunan jumlah siswa SD", desc: "Justru meningkatkan kebutuhan kesiapan perangkat." }
+        ],
+        correct: "A",
+        explanation: "Tepat! Perubahan kebijakan pemerintah sering memunculkan peluang usaha baru, seperti jasa setting lab komputer untuk ANBK."
+      },
+      {
+        type: "choice",
+        badge: "FAKTOR INTERNAL • ASET PRODUKSI SEKOLAH",
+        context: "SMK memiliki mesin printer 3D dan alat pemotong akrilik di laboratorium inovasi yang jarang terpakai di sore hari setelah jam pelajaran selesai.",
+        prompt: "Produk kreatif berbasis TKJ yang dapat diproduksi memanfaatkan aset internal tersebut adalah...",
+        options: [
+          { id: "A", label: "Casing Custom Mini Server, Bracket Router, & Gantungan Kunci NFC", desc: "Memanfaatkan mesin cetak 3D/akrilik untuk aksesoris perangkat IT." },
+          { id: "B", label: "Jasa Cuci Motor Steam", desc: "Tidak menggunakan fasilitas laboratorium inovasi sekolah." },
+          { id: "C", label: "Penjualan Pulsa Listrik Token", desc: "Tidak memanfaatkan printer 3D maupun akrilik." },
+          { id: "D", label: "Jasa Pengetikan Makalah Manual", desc: "Tidak menggunakan peralatan manufaktur digital." }
+        ],
+        correct: "A",
+        explanation: "Kreatif! Memanfaatkan aset sekolah (printer 3D/akrilik) untuk membuat bracket router atau casing IoT adalah sinergi yang menguntungkan."
+      },
+      {
+        type: "choice",
+        badge: "ANALISIS MASALAH • PAIN POINT KONSUMEN",
+        context: "Banyak pemilik kos-kosan di sekitar kampus/sekolah mengeluhkan tagihan listrik membengkak dan pemakaian Wi-Fi tidak adil karena satu penyewa mengunduh file besar sehingga penyewa lain tidak bisa browsing.",
+        prompt: "Produk/jasa solusi TKJ yang paling tepat menjawab masalah (pain point) pemilik kos tersebut adalah...",
+        options: [
+          { id: "A", label: "Instalasi Manajemen Bandwidth Hotspot Voucher / Limitasi Queue Mikrotik", desc: "Membagi kecepatan internet secara adil per kamar/pengguna." },
+          { id: "B", label: "Menambah daya listrik PLN menjadi 10.000 Watt", desc: "Tidak menyelesaikan masalah pembagian bandwidth internet." },
+          { id: "C", label: "Menjual meja belajar kayu untuk kamar kos", desc: "Bukan solusi permasalahan jaringan internet." },
+          { id: "D", label: "Mematikan router setiap malam pukul 20.00", desc: "Merugikan penyewa yang sedang belajar atau bekerja." }
+        ],
+        correct: "A",
+        explanation: "Sangat tepat! Manajemen bandwidth Mikrotik (Simple Queue / Hotspot Voucher) langsung menyelesaikan masalah rebutan bandwidth di kos-kosan."
+      },
+      {
+        type: "choice",
+        badge: "STUDI KASUS • PEMETAAN LINGKUNGAN",
+        context: "Tim siswa TKJ melakukan survei ke 15 kantor desa di kabupatennya. Ditemukan bahwa 12 kantor desa sudah memiliki komputer dan internet, tetapi sering terkena virus ransomware dan tidak memiliki sistem backup data arsip desa.",
+        prompt: "Berdasarkan temuan survei eksternal tersebut, paket layanan yang paling relevan ditawarkan adalah...",
+        options: [
+          { id: "A", label: "Paket Instalasi Server NAS Lokal, Antivirus Resmi, & Otomatisasi Backup Data", desc: "Melindungi arsip penting desa dari kehilangan akibat virus maupun kerusakan harddisk." },
+          { id: "B", label: "Paket Pembuatan Video TikTok Hiburan", desc: "Tidak menjawab masalah keamanan data kantor desa." },
+          { id: "C", label: "Penjualan Aksesoris Gaming RGB", desc: "Tidak sesuai dengan kebutuhan administrasi pemerintahan desa." },
+          { id: "D", label: "Jasa Pemasangan Parabola TV", desc: "Tidak menyelesaikan ancaman ransomware dan kehilangan data." }
+        ],
+        correct: "A",
+        explanation: "Luar biasa! Pemetaan masalah lapangan menghasilkan solusi nyata berupa sistem NAS backup dan keamanan endpoint kantor desa."
+      },
+      {
+        type: "choice",
+        badge: "EVALUASI PELUANG • PRIORITAS EKSEKUSI",
+        context: "Dalam diskusi kelas, muncul 4 ide usaha: (1) Jasa instalasi CCTV rumah tangga, (2) Pembuatan satelit komunikasi mikro, (3) Jasa perakitan & pembersihan debu PC/laptop, (4) Konfigurasi jaringan kantor kecil.",
+        prompt: "Manakah ide yang TIDAK layak dieksekusi di tingkat SMK karena keterbatasan regulasi dan modal raksasa?",
+        options: [
+          { id: "A", label: "Ide nomor (1) — Instalasi CCTV rumah tangga", desc: "Sangat layak dan sesuai kompetensi TKJ." },
+          { id: "B", label: "Ide nomor (2) — Pembuatan satelit komunikasi mikro", desc: "Membutuhkan teknologi dirgantara, izin orbit internasional, dan modal puluhan miliar." },
+          { id: "C", label: "Ide nomor (3) — Perakitan & pembersihan PC/laptop", desc: "Mudah dijalankan dengan peralatan bengkel TKJ." },
+          { id: "D", label: "Ide nomor (4) — Konfigurasi jaringan kantor kecil", desc: "Sesuai standar kompetensi keahlian jaringan dasar." }
+        ],
+        correct: "B",
+        explanation: "Tepat! Peluang usaha yang baik harus realistis dan terjangkau secara modal, regulasi, serta keahlian tim."
+      }
+    ]
+  },
+  {
+    level: 3,
+    title: "Inkubator Peluang Usaha Potensial TKJ",
+    topic: "Menyeleksi & Memvalidasi Peluang Usaha yang Layak (Feasible)",
+    summaryDesc: "Selamat! Kamu lolos tahap inkubasi bisnis karena mampu menyaring ide usaha yang realistis, menguntungkan, dan sesuai kompetensi TKJ.",
+    questions: [
+      {
+        type: "choice",
+        badge: "INKUBATOR BISNIS • SELEKSI IDE 1",
+        context: "Tim siswa kelas XI TKJ memiliki modal awal Rp1.500.000, peralatan crimping, LAN tester, dan keahlian konfigurasi Mikrotik serta perakitan PC. Mereka ingin memilih satu ide bisnis yang paling cepat menghasilkan arus kas positif.",
+        prompt: "Manakah ide usaha yang paling POTENSIAL dan LAYAK (feasible) dijalankan segera oleh tim tersebut?",
+        options: [
+          { id: "A", label: "Membangun Data Center Tier-4 Mandiri", desc: "Membutuhkan investasi puluhan miliar dan sertifikasi infrastruktur tinggi." },
+          { id: "B", label: "Jasa Instalasi Jaringan SOHO, Crimping Kabel, & Rakit PC Custom", desc: "Modal sesuai, alat sudah tersedia, dan permintaan pasar lokal tinggi." },
+          { id: "C", label: "Memproduksi Chipset Prosesor Lokal", desc: "Membutuhkan pabrik semikonduktor berteknologi tinggi." },
+          { id: "D", label: "Membuka Jasa Rental PS1 Klasik", desc: "Tidak relevan dengan kompetensi jaringan dan tren pasar." }
+        ],
+        correct: "B",
+        explanation: "Tepat! Peluang usaha potensial harus selaras dengan modal yang dimiliki, ketersediaan alat/keahlian, serta kebutuhan nyata pasar."
+      },
+      {
+        type: "choice",
+        badge: "VALIDASI PASAR & NILAI TAMBAH",
+        context: "Di sebuah kecamatan sudah ada 3 toko komputer yang menjual perangkat keras. Agar startup siswa TKJ mampu bersaing dan menarik pelanggan, diperlukan diferensiasi (nilai tambah).",
+        prompt: "Strategi diferensiasi paling efektif bagi usaha jasa jaringan pemula adalah...",
+        options: [
+          { id: "A", label: "Menjual barang dengan harga di bawah harga beli agar cepat laku", desc: "Menyebabkan kerugian finansial dan bisnis bangkrut." },
+          { id: "B", label: "Layanan Konsultasi Gratis, Garansi Konfigurasi 30 Hari, & Respon Cepat", desc: "Memberikan rasa aman dan pendampingan teknis yang jarang diberikan toko biasa." },
+          { id: "C", label: "Meniru persis spanduk dan nama toko pesaing", desc: "Melanggar etika bisnis dan tidak menciptakan keunikan." },
+          { id: "D", label: "Membuka toko hanya 2 jam sehari tanpa kontak WhatsApp", desc: "Menghambat akses pelanggan untuk memesan layanan." }
+        ],
+        correct: "B",
+        explanation: "Benar! Garansi layanan, konsultasi gratis, dan respon cepat adalah nilai tambah utama dalam bisnis jasa IT."
+      },
+      {
+        type: "choice",
+        badge: "ANALISIS RISIKO & KELAYAKAN",
+        context: "Seorang siswa ingin membuka usaha jasa pembuatan website profil sekolah dan UMKM menggunakan CMS & cloud hosting murah, namun ia belum mahir membuat desain grafis logo.",
+        prompt: "Langkah paling bijak agar peluang usaha tersebut tetap berjalan optimal adalah...",
+        options: [
+          { id: "A", label: "Membatalkan seluruh rencana usaha selamanya", desc: "Terlalu cepat menyerah sebelum mencari solusi kolaborasi." },
+          { id: "B", label: "Berkolaborasi dengan siswa jurusan DKV/Multimedia sebagai mitra desain", desc: "Menutup kelemahan teknis melalui kemitraan lintas keahlian." },
+          { id: "C", label: "Mengambil logo milik perusahaan lain dari internet tanpa izin", desc: "Melanggar hak cipta dan merusak reputasi bisnis." },
+          { id: "D", label: "Menyerahkan website tanpa logo dan tampilan berantakan", desc: "Menurunkan kepuasan pelanggan." }
+        ],
+        correct: "B",
+        explanation: "Kolaborasi lintas keahlian (misal TKJ dengan DKV) adalah praktik cerdas dalam inkubasi startup untuk melengkapi kompetensi tim."
+      },
+      {
+        type: "choice",
+        badge: "INDIKATOR PELUANG POTENSIAL",
+        context: "Dalam menilai apakah sebuah peluang usaha layak dieksekusi, wirausahawan perlu mengevaluasi aspek permintaan pasar, margin keuntungan, dan keberlanjutan (sustainability).",
+        prompt: "Manakah ciri peluang usaha bidang TKJ yang memiliki keberlanjutan jangka panjang (recurring revenue)?",
+        options: [
+          { id: "A", label: "Kontrak Maintenance Jaringan & Monitoring CCTV Bulanan untuk Kantor/Sekolah", desc: "Menghasilkan pendapatan berulang setiap bulan melalui layanan pemeliharaan berkala." },
+          { id: "B", label: "Menjual satu kali kabel LAN bekas tanpa layanan lanjutan", desc: "Transaksi putus satu kali dengan margin sangat kecil." },
+          { id: "C", label: "Jasa instalasi aplikasi bajakan untuk laptop mahasiswa", desc: "Ilegal dan berisiko hukum tinggi." },
+          { id: "D", label: "Menjual casing HP musiman", desc: "Bergantung pada tren sesaat dan bukan kompetensi inti TKJ." }
+        ],
+        correct: "A",
+        explanation: "Luar biasa! Layanan kontrak maintenance berkala menciptakan pendapatan berulang (recurring revenue) yang menjaga stabilitas kas perusahaan."
+      },
+      {
+        type: "choice",
+        badge: "VALIDASI IDE • MINIMUM VIABLE PRODUCT (MVP)",
+        context: "Sebelum menyewa kantor dan membeli puluhan unit router untuk stok, tim startup TKJ membuat brosur digital dan menawarkan paket 'Audit & Optimasi Wi-Fi Kantor' ke 10 klinik kesehatan terdekat untuk melihat minat bayar mereka.",
+        prompt: "Tujuan utama langkah pengujian pasar awal (validasi MVP) tersebut adalah...",
+        options: [
+          { id: "A", label: "Membuktikan apakah pelanggan benar-benar bersedia membayar sebelum keluar modal besar", desc: "Menguji validitas permintaan pasar secara nyata." },
+          { id: "B", label: "Menghabiskan anggaran promosi sekolah", desc: "Bukan tujuan dari validasi pasar." },
+          { id: "C", label: "Menyembunyikan harga layanan dari calon klien", desc: "Justru untuk menguji kesesuaian harga." },
+          { id: "D", label: "Menghindari pembayaran pajak usaha", desc: "Tidak berkaitan dengan validasi pasar." }
+        ],
+        correct: "A",
+        explanation: "Tepat! Validasi pasar memastikan ada pembeli nyata (willingness to pay) sebelum kita menginvestasikan modal besar."
+      },
+      {
+        type: "choice",
+        badge: "ASPEK KELAYAKAN FINANSIAL • HPP",
+        context: "Dalam proyek instalasi 4 titik CCTV di sebuah toko, biaya kabel, konektor BNC, adaptor, dan transport teknisi adalah Rp600.000 (belum termasuk kamera yang sudah dibeli klien). Tim menetapkan tarif jasa total Rp1.000.000.",
+        prompt: "Berapa margin keuntungan kotor (gross profit) dan persentasenya dari pendapatan proyek tersebut?",
+        options: [
+          { id: "A", label: "Rp400.000 (40% dari total pendapatan)", desc: "Pendapatan Rp1.000.000 dikurangi biaya langsung Rp600.000." },
+          { id: "B", label: "Rp600.000 (60% dari total pendapatan)", desc: "Itu adalah jumlah biaya operasional langsung, bukan laba." },
+          { id: "C", label: "Rp1.600.000 (160% dari total pendapatan)", desc: "Salah menjumlahkan biaya dan pendapatan." },
+          { id: "D", label: "Rp100.000 (10% dari total pendapatan)", desc: "Perhitungan selisih tidak tepat." }
+        ],
+        correct: "A",
+        explanation: "Benar! Laba kotor = Rp1.000.000 - Rp600.000 = Rp400.000, yaitu (400.000 / 1.000.000) x 100% = 40%."
+      },
+      {
+        type: "choice",
+        badge: "ASPEK LEGALITAS & IZIN USAHA",
+        context: "Usaha jasa jaringan siswa TKJ mulai berkembang dan mendapatkan tender pengadaan perangkat jaringan dari instansi pemerintah daerah yang mensyaratkan dokumen legalitas resmi.",
+        prompt: "Dokumen perizinan berusaha berbasis risiko yang wajib dimiliki pelaku usaha di Indonesia saat ini melalui sistem OSS adalah...",
+        options: [
+          { id: "A", label: "NIB (Nomor Induk Berusaha) & NPWP Badan/Usaha", desc: "Identitas legal resmi pelaku usaha yang diterbitkan melalui sistem OSS." },
+          { id: "B", label: "Kartu Anggota Perpustakaan Sekolah", desc: "Bukan dokumen legalitas usaha komersial." },
+          { id: "C", label: "Sertifikat Lomba Kebersihan Kelas", desc: "Tidak berlaku sebagai dokumen legalitas perusahaan." },
+          { id: "D", label: "SIM C Pribadi Pemilik", desc: "Hanya izin mengemudi kendaraan bermotor." }
+        ],
+        correct: "A",
+        explanation: "Tepat sekali! NIB (Nomor Induk Berusaha) melalui OSS dan NPWP adalah syarat utama kelayakan legalitas usaha."
+      },
+      {
+        type: "choice",
+        badge: "ANALISIS PESAING (COMPETITOR ANALYSIS)",
+        context: "Saat menganalisis pesaing di bidang jasa servis laptop dan jaringan, tim menemukan kelemahan utama pesaing: waktu pengerjaan sangat lama (hingga 1 minggu) dan pelanggan tidak pernah mendapat kabar progres perbaikan.",
+        prompt: "Inovasi layanan yang dapat dijadikan keunggulan kompetitif (USP) berdasarkan kelemahan pesaing tersebut adalah...",
+        options: [
+          { id: "A", label: "Layanan Express Same-Day & Notifikasi Status Progres via WhatsApp Otomatis", desc: "Menjawab langsung kekecewaan pelanggan terhadap lambatnya layanan pesaing." },
+          { id: "B", label: "Ikut memperlama waktu servis menjadi 2 minggu", desc: "Meniru kelemahan pesaing akan membuat pelanggan kabur." },
+          { id: "C", label: "Menutup nomor telepon bengkel agar tidak ditanya klien", desc: "Memperburuk komunikasi dengan pelanggan." },
+          { id: "D", label: "Menaikkan harga 3 kali lipat tanpa peningkatan layanan", desc: "Tidak memberikan nilai tambah bagi konsumen." }
+        ],
+        correct: "A",
+        explanation: "Cerdas! Kelemahan terbesar pesaing adalah celah terbaik untuk menciptakan Unique Selling Proposition (USP)."
+      },
+      {
+        type: "choice",
+        badge: "SKALABILITAS USAHA (SCALABILITY)",
+        context: "Seorang siswa TKJ membuat template konfigurasi firewall Mikrotik anti-serangan DDoS/Bruteforce dan script auto-backup yang dapat dijual secara digital melalui website kepada ratusan admin jaringan di seluruh Indonesia.",
+        prompt: "Mengapa model bisnis produk digital tersebut dinilai memiliki tingkat skalabilitas sangat tinggi?",
+        options: [
+          { id: "A", label: "Diproduksi sekali namun dapat dijual berulang kali tanpa biaya bahan baku tambahan", desc: "Margin keuntungan tinggi dan jangkauan pasar nasional/global tanpa batas jarak." },
+          { id: "B", label: "Membutuhkan pengiriman truk kontainer ke setiap pembeli", desc: "Produk digital dikirim secara daring tanpa logistik fisik." },
+          { id: "C", label: "Hanya bisa dibeli oleh 1 orang saja", desc: "Justru bisa dibeli oleh banyak pengguna secara bersamaan." },
+          { id: "D", label: "Membutuhkan sewa gudang seluas 1 hektar", desc: "Tidak memerlukan penyimpanan fisik." }
+        ],
+        correct: "A",
+        explanation: "Sangat tepat! Produk digital (script, template, e-course teknis) memiliki biaya replikasi mendekati nol sehingga sangat mudah diskalakan."
+      },
+      {
+        type: "choice",
+        badge: "STUDI KASUS • KEPUTUSAN PIVOT",
+        context: "Setelah 3 bulan menjalankan usaha 'Sewa Modem Wi-Fi Harian untuk Siswa', tim mendapati biaya kehilangan/kerusakan modem lebih besar daripada uang sewa yang masuk. Namun, banyak klien justru meminta jasa 'Setting Router & Perbaikan Sinyal Wi-Fi Rumah'.",
+        prompt: "Keputusan bisnis paling tepat yang harus diambil tim tersebut adalah...",
+        options: [
+          { id: "A", label: "Melakukan Pivot (mengalihkan fokus model bisnis ke Jasa Setting & Optimasi Wi-Fi)", desc: "Meninggalkan lini yang merugi dan fokus pada layanan yang terbukti dibutuhkan pasar." },
+          { id: "B", label: "Memaksakan menyewakan modem hingga seluruh modal habis", desc: "Mengabaikan data kerugian dan kebutuhan pasar." },
+          { id: "C", label: "Membubarkan tim dan saling menyalahkan", desc: "Tidak menyelesaikan masalah secara profesional." },
+          { id: "D", label: "Membeli 100 modem baru lagi untuk disewakan", desc: "Memperbesar kerugian pada model bisnis yang tidak valid." }
+        ],
+        correct: "A",
+        explanation: "Luar biasa! Pivot adalah perubahan strategi terarah berdasarkan umpan balik nyata pasar untuk menyelamatkan dan menumbuhkan bisnis."
+      }
+    ]
+  },
+  {
+    level: 4,
+    title: "Matriks Strategi SWOT & Inovasi SCAMPER",
+    topic: "Analisis SWOT & Teknik Modifikasi Inovasi SCAMPER",
+    summaryDesc: "Analisis strategismu tajam! Kamu mampu memetakan matriks SWOT dan menerapkan inovasi SCAMPER pada produk/jasa TKJ.",
+    questions: [
+      {
+        type: "choice",
+        badge: "MATRIKS ANALISIS SWOT • INTERNAL 1",
+        context: "Dalam menyusun rencana bisnis 'NetGuard IT Solution', tim mencatat bahwa mereka memiliki sertifikasi kompetensi Mikrotik MTCNA dan peralatan fiber optik lengkap, namun belum memiliki ruko fisik di jalan utama.",
+        prompt: "Dalam matriks SWOT, sertifikasi MTCNA dan peralatan lengkap dikategorikan sebagai...",
+        options: [
+          { id: "S", label: "Strength (Kekuatan)", desc: "Faktor keunggulan internal yang dimiliki oleh tim/perusahaan." },
+          { id: "W", label: "Weakness (Kelemahan)", desc: "Keterbatasan internal (seperti belum adanya ruko fisik)." },
+          { id: "O", label: "Opportunity (Peluang)", desc: "Faktor eksternal yang menguntungkan dari luar perusahaan." },
+          { id: "T", label: "Threat (Ancaman)", desc: "Faktor eksternal yang dapat menghambat bisnis." }
+        ],
+        correct: "S",
+        explanation: "Tepat! Keahlian bersertifikat dan kelengkapan alat adalah keunggulan internal sehingga masuk dalam kuadran Strength (S)."
+      },
+      {
+        type: "choice",
+        badge: "MATRIKS ANALISIS SWOT • EKSTERNAL 1",
+        context: "Munculnya penyedia layanan internet (ISP) besar yang menawarkan paket gratis instalasi router dan munculnya perang harga antar teknisi freelance di media sosial menjadi tantangan serius bagi startup siswa.",
+        prompt: "Faktor eksternal berupa munculnya pesaing besar dan perang harga tersebut masuk ke dalam kuadran...",
+        options: [
+          { id: "S", label: "Strength (Kekuatan)", desc: "Aset positif dari dalam organisasi." },
+          { id: "W", label: "Weakness (Kelemahan)", desc: "Kekurangan internal perusahaan." },
+          { id: "O", label: "Opportunity (Peluang)", desc: "Tren pasar eksternal yang mendukung pertumbuhan." },
+          { id: "T", label: "Threat (Ancaman)", desc: "Tantangan/risiko dari lingkungan eksternal yang dapat mengancam pangsa pasar." }
+        ],
+        correct: "T",
+        explanation: "Benar! Kompetitor agresif dan perang harga berasal dari luar perusahaan dan berpotensi mengancam bisnis, sehingga disebut Threat (T)."
+      },
+      {
+        type: "choice",
+        badge: "STRATEGI MATRIKS SWOT • WO (WEAKNESS-OPPORTUNITY)",
+        context: "Sebuah tim TKJ memiliki kelemahan internal (Weakness) berupa modal terbatas dan belum punya toko fisik, tetapi di luar sana terdapat peluang besar (Opportunity) berupa meningkatnya tren belanja jasa melalui Google Maps, Instagram, dan marketplace lokal.",
+        prompt: "Strategi WO (meminimalkan kelemahan untuk menangkap peluang) yang paling tepat adalah...",
+        options: [
+          { id: "A", label: "Mengoptimalkan Pemasaran Digital (Google Business Profile & Media Sosial) tanpa Sewa Ruko", desc: "Menutup ketiadaan toko fisik dengan kehadiran digital yang kuat dan biaya rendah." },
+          { id: "B", label: "Berutang ke rentenir berbunga tinggi demi menyewa ruko mewah", desc: "Menambah risiko kebangkrutan finansial." },
+          { id: "C", label: "Berhenti promosi sampai punya gedung sendiri", desc: "Melewatkan peluang pasar digital yang sedang tumbuh." },
+          { id: "D", label: "Menjual seluruh peralatan praktik untuk membayar sewa tempat", desc: "Menghilangkan kemampuan produksi utama." }
+        ],
+        correct: "A",
+        explanation: "Strategi cerdas! Memanfaatkan peluang digital untuk mengatasi keterbatasan toko fisik adalah contoh penerapan strategi WO yang tepat."
+      },
+      {
+        type: "choice",
+        badge: "STRATEGI MATRIKS SWOT • ST (STRENGTH-THREAT)",
+        context: "Kekuatan (Strength) tim TKJ adalah keahlian khusus di bidang keamanan jaringan (Cyber Security) dan konfigurasi VPN, sementara ancamannya (Threat) adalah banyaknya tukang pasang Wi-Fi rumahan yang banting harga murah.",
+        prompt: "Strategi ST (menggunakan kekuatan untuk menghadapi ancaman perang harga) yang paling efektif adalah...",
+        options: [
+          { id: "A", label: "Fokus menyasar segmen Klinik, Kantor Notaris, & Sekolah yang butuh keamanan data tinggi", desc: "Menghindari perang harga pasar receh dengan menawarkan keahlian spesialis bernilai tinggi." },
+          { id: "B", label: "Ikut menurunkan tarif jasa hingga di bawah biaya transport", desc: "Merusak margin keuntungan sendiri." },
+          { id: "C", label: "Menjelek-jelekkan tukang pasang Wi-Fi lain di media sosial", desc: "Melanggar etika bisnis dan merusak citra profesional." },
+          { id: "D", label: "Menghapus layanan keamanan jaringan dari daftar menu", desc: "Justru membuang keunggulan utama perusahaan." }
+        ],
+        correct: "A",
+        explanation: "Tepat sekali! Spesialisasi segmen yang mengutamakan keamanan jaringan membuat startup Anda tidak terjebak perang harga."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 1 (COMBINE)",
+        context: "Sebuah tim TKJ menggabungkan (mengombinasikan) fungsi Router Wi-Fi, Mini Server Cloud Lokal (NAS), dan sistem absensi RFID siswa ke dalam satu kotak perangkat pintar hemat daya untuk kelas.",
+        prompt: "Teknik inovasi SCAMPER yang diterapkan dalam pengembangan produk tersebut adalah...",
+        options: [
+          { id: "S", label: "Substitute (Mengganti)", desc: "Mengganti bahan baku kabel tembaga menjadi serat optik." },
+          { id: "C", label: "Combine (Mengombinasikan)", desc: "Menggabungkan beberapa fungsi perangkat berbeda menjadi satu solusi terpadu." },
+          { id: "E", label: "Eliminate (Menghilangkan)", desc: "Menghapus fitur yang tidak diperlukan pelanggan." },
+          { id: "R", label: "Reverse (Membalikkan)", desc: "Membalik urutan alur proses layanan." }
+        ],
+        correct: "C",
+        explanation: "Cerdas! Menggabungkan router, mini NAS, dan RFID menjadi satu perangkat multifungsi adalah penerapan teknik Combine (C)."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 2 (REVERSE)",
+        context: "Biasanya pelanggan harus membawa PC/laptop yang rusak ke tempat servis dan menunggu berhari-hari. Startup siswa TKJ membalik alur layanan tersebut menjadi sistem 'Remote Troubleshooting via AnyDesk/SSH & Layanan Jemput Antar Teknisi' dalam 1 jam.",
+        prompt: "Perubahan alur proses layanan dari 'pelanggan datang ke toko' menjadi 'teknisi/sistem mendatangi pelanggan secara remote' merupakan penerapan teknik SCAMPER...",
+        options: [
+          { id: "P", label: "Put to another use", desc: "Menggunakan komponen bekas untuk fungsi baru." },
+          { id: "E", label: "Eliminate", desc: "Menghilangkan garansi produk." },
+          { id: "R", label: "Reverse / Rearrange (Membalikkan Alur)", desc: "Mengubah urutan/pola distribusi layanan konvensional menjadi lebih praktis." },
+          { id: "M", label: "Modify", desc: "Hanya mengubah warna casing perangkat." }
+        ],
+        correct: "R",
+        explanation: "Sangat tepat! Membalik alur transaksi konvensional menjadi remote & jemput-antar merupakan inovasi Reverse/Rearrange dalam SCAMPER."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 3 (SUBSTITUTE)",
+        context: "Untuk menekan biaya pengadaan server lokal di sekolah pedesaan yang anggarannya terbatas, tim TKJ mengganti lisensi sistem operasi server berbayar mahal dengan distro Linux Ubuntu Server/Proxmox yang stabil dan gratis.",
+        prompt: "Langkah penggantian komponen perangkat lunak tersebut termasuk dalam teknik SCAMPER...",
+        options: [
+          { id: "S", label: "Substitute (Mengganti)", desc: "Mengganti komponen/sistem dengan alternatif yang lebih efisien tanpa mengurangi fungsi." },
+          { id: "A", label: "Adapt (Mengadaptasi)", desc: "Meniru konsep bisnis dari industri otomotif." },
+          { id: "M", label: "Magnify (Memperbesar)", desc: "Memperbesar ukuran fisik casing server." },
+          { id: "E", label: "Eliminate (Menghilangkan)", desc: "Menghapus seluruh sistem jaringan." }
+        ],
+        correct: "S",
+        explanation: "Benar! Mengganti lisensi berbayar dengan solusi open-source adalah penerapan langsung dari Substitute (S)."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 4 (PUT TO ANOTHER USE)",
+        context: "Banyak PC bekas generasi lama di gudang sekolah yang sudah lambat untuk menjalankan Windows 11. Siswa TKJ memanfaatkannya kembali dengan menginstal sistem operasi router (pfSense / MikroTik CHR / OpenWrt) sehingga berubah fungsi menjadi Firewall & Load Balancer tangguh.",
+        prompt: "Pemanfaatan ulang perangkat lama untuk fungsi baru tersebut adalah contoh teknik SCAMPER...",
+        options: [
+          { id: "P", label: "Put to Another Use (Memanfaatkan untuk Fungsi Lain)", desc: "Memberikan kegunaan baru yang bernilai tinggi pada barang lama/bekas." },
+          { id: "E", label: "Eliminate (Menghilangkan)", desc: "Membuang PC bekas ke tempat sampah elektronik." },
+          { id: "C", label: "Combine (Mengombinasikan)", desc: "Menggabungkan monitor dengan printer." },
+          { id: "R", label: "Reverse (Membalikkan)", desc: "Membalik posisi motherboard di dalam casing." }
+        ],
+        correct: "P",
+        explanation: "Luar biasa! Mengubah PC lawas menjadi dedicated firewall router adalah contoh jenius dari Put to Another Use (P)."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 5 (ELIMINATE)",
+        context: "Dalam paket layanan Internet Rakyat untuk UMKM mikro, tim menghilangkan kewajiban kontrak berlangganan 12 bulan yang memberatkan serta menghilangkan biaya denda pemutusan, diganti sistem prabayar fleksibel.",
+        prompt: "Menghapus syarat yang rumit dan memberatkan pelanggan tersebut menerapkan prinsip SCAMPER...",
+        options: [
+          { id: "E", label: "Eliminate (Menghilangkan)", desc: "Menyederhanakan layanan dengan membuang hambatan/fitur yang tidak disukai pelanggan." },
+          { id: "M", label: "Modify/Magnify (Memperbesar)", desc: "Menambah durasi kontrak menjadi 5 tahun." },
+          { id: "S", label: "Substitute (Mengganti)", desc: "Mengganti kabel fiber dengan kabel telepon." },
+          { id: "A", label: "Adapt (Mengadaptasi)", desc: "Meniru aturan bank konvensional." }
+        ],
+        correct: "E",
+        explanation: "Tepat! Eliminate bukan hanya membuang komponen fisik, tetapi juga menghapus aturan/biaya yang menghambat keputusan beli pelanggan."
+      },
+      {
+        type: "choice",
+        badge: "INOVASI SCAMPER • KASUS 6 (ADAPT)",
+        context: "Terinspirasi dari sistem langganan bulanan Netflix dan Spotify, sebuah usaha jasa IT TKJ membuat paket 'IT Care Subscription Rp150.000/bulan' untuk kafe dan toko, di mana pelanggan bebas memanggil teknisi kapan saja tanpa biaya jasa tambahan.",
+        prompt: "Meniru model bisnis dari industri hiburan digital ke industri jasa perawatan IT merupakan penerapan teknik...",
+        options: [
+          { id: "A", label: "Adapt (Mengadaptasi)", desc: "Mengadopsi konsep atau model sukses dari bidang/industri lain ke bisnis kita." },
+          { id: "E", label: "Eliminate (Menghilangkan)", desc: "Menghapus layanan perbaikan perangkat." },
+          { id: "R", label: "Reverse (Membalikkan)", desc: "Membalik urutan kabel straight menjadi cross." },
+          { id: "S", label: "Substitute (Mengganti)", desc: "Mengganti teknisi dengan mesin penjual otomatis." }
+        ],
+        correct: "A",
+        explanation: "Sangat tepat! Mengadaptasi model langganan (subscription) dari industri lain ke layanan IT adalah penerapan Adapt (A) yang sangat efektif."
+      }
+    ]
+  },
+  {
+    level: 5,
+    title: "Final Boss: Blueprint Business Model Canvas (BMC)",
+    topic: "Merancang 9 Blok Business Model Canvas Startup TKJ",
+    summaryDesc: "LUAR BIASA! Kamu telah menamatkan seluruh 5 Level Cyber-Startup Quest dan merancang Blueprint BMC dengan sempurna!",
+    questions: [
+      {
+        type: "choice",
+        badge: "BMC BLOCK • VALUE PROPOSITION",
+        context: "Startup 'CloudKantin & Wi-Fi Sekolah' menawarkan keunggulan utama berupa 'Internet sekolah stabil anti-lag dengan sistem voucher digital otomatis dan filter konten aman untuk pembelajaran'.",
+        prompt: "Pernyataan keunggulan nilai yang ditawarkan kepada pelanggan tersebut menempati blok BMC...",
+        options: [
+          { id: "VP", label: "Value Propositions (Proposisi Nilai)", desc: "Keunikan dan manfaat solusi yang memecahkan masalah pelanggan." },
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Rincian pengeluaran operasional dan pembelian bandwidth." },
+          { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Pihak eksternal seperti vendor ISP." },
+          { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Perangkat router dan server." }
+        ],
+        correct: "VP",
+        explanation: "Tepat! Value Propositions menjelaskan nilai manfaat dan keunggulan solusi yang membuat pelanggan memilih layanan kita."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • CHANNELS",
+        context: "Untuk menjangkau pelanggan sekolah, kantor, dan UMKM sekitar, tim memasarkan jasa instalasi jaringan melalui Instagram Reels portofolio proyek, WhatsApp Business katalog, dan demo langsung ke kepala sekolah.",
+        prompt: "Media atau saluran yang digunakan untuk menyampaikan informasi dan layanan kepada pelanggan disebut blok...",
+        options: [
+          { id: "CH", label: "Channels (Saluran)", desc: "Jalur komunikasi, distribusi, dan penjualan kepada segmen pelanggan." },
+          { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Sumber pemasukan uang tunai dari pelanggan." },
+          { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Kegiatan teknis crimping dan konfigurasi." },
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Biaya transportasi dan alat kerja." }
+        ],
+        correct: "CH",
+        explanation: "Benar! Channels adalah jembatan penghubung antara Value Propositions perusahaan dengan Customer Segments."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • KEY PARTNERSHIPS",
+        context: "Dalam menjalankan bisnis jasa instalasi fiber optik dan CCTV, startup siswa bekerja sama dengan distributor resmi kabel/kamera untuk mendapatkan harga grosir serta menggandeng ISP lokal.",
+        prompt: "Distributor perangkat keras dan ISP lokal dalam kanvas model bisnis dikelompokkan ke dalam blok...",
+        options: [
+          { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Jaringan pemasok dan mitra strategis yang mendukung kelancaran bisnis." },
+          { id: "CR", label: "Customer Relationships (Hubungan Pelanggan)", desc: "Layanan purna jual dan grup support pelanggan." },
+          { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Penjualan paket instalasi." },
+          { id: "SEG", label: "Customer Segments (Segmen Pelanggan)", desc: "Target pasar pengguna jasa." }
+        ],
+        correct: "KP",
+        explanation: "Sangat tepat! Pemasok perangkat dan ISP mitra termasuk dalam Key Partnerships yang memperkuat rantai pasok bisnis."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • REVENUE STREAMS",
+        context: "Startup mendapatkan pemasukan dari biaya jasa instalasi jaringan awal, penjualan paket langganan maintenance bulanan, dan komisi penjualan perangkat keras router.",
+        prompt: "Ketiga sumber pemasukan finansial tersebut dicatat pada blok BMC...",
+        options: [
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Biaya gaji teknisi, kuota internet, dan pembelian kabel." },
+          { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Aliran kas masuk yang dihasilkan perusahaan dari setiap segmen pelanggan." },
+          { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Aset fisik dan intelektual tim." },
+          { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Proses survei lokasi dan konfigurasi jaringan." }
+        ],
+        correct: "RS",
+        explanation: "Sempurna! Revenue Streams menggambarkan bagaimana bisnis menghasilkan uang dari nilai yang diberikan kepada pelanggan."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • CUSTOMER SEGMENTS",
+        context: "Dalam merancang BMC, tim membagi target pasar utamanya menjadi tiga kelompok spesifik: (1) Pemilik kafe/warkop dengan Wi-Fi publik, (2) Kantor klinik kesehatan, dan (3) Pengelola rumah kos mahasiswa.",
+        prompt: "Pengelompokan target pelanggan spesifik yang dilayani oleh perusahaan tersebut menempati blok...",
+        options: [
+          { id: "SEG", label: "Customer Segments (Segmen Pelanggan)", desc: "Kelompok orang atau organisasi berbeda yang ingin dijangkau dan dilayani bisnis." },
+          { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Pemasok kabel LAN dan router." },
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Pengeluaran operasional bulanan." },
+          { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Alat fusion splicer dan OTDR." }
+        ],
+        correct: "SEG",
+        explanation: "Tepat sekali! Customer Segments adalah jantung dari BMC karena tanpa pelanggan yang jelas, model bisnis tidak akan berjalan."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • CUSTOMER RELATIONSHIPS",
+        context: "Agar pelanggan tidak berpindah ke teknisi lain setelah instalasi selesai, tim menyediakan grup WhatsApp VIP Support, layanan monitoring jaringan jarak jauh, dan diskon 20% untuk perpanjangan kontrak tahunan.",
+        prompt: "Strategi menjaga loyalitas dan interaksi berkelanjutan dengan klien tersebut masuk dalam blok...",
+        options: [
+          { id: "CR", label: "Customer Relationships (Hubungan Pelanggan)", desc: "Cara perusahaan membangun, mempertahankan, dan meningkatkan hubungan dengan pelanggan." },
+          { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Pemasangan tiang kabel udara." },
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Tagihan listrik bengkel kerja." },
+          { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Kerja sama dengan vendor cloud." }
+        ],
+        correct: "CR",
+        explanation: "Benar! Customer Relationships menentukan bagaimana kita mempertahankan klien lama dan menarik klien baru."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • KEY RESOURCES",
+        context: "Untuk menjalankan operasional harian, startup TKJ membutuhkan teknisi bersertifikat MTCNA, alat fusion splicer, laptop konfigurasi, serta hak cipta script auto-billing buatan tim sendiri.",
+        prompt: "Aset fisik, sumber daya manusia, dan kekayaan intelektual yang wajib dimiliki agar bisnis berjalan disebut blok...",
+        options: [
+          { id: "KR", label: "Key Resources (Sumber Daya Utama)", desc: "Aset terpenting yang diperlukan agar model bisnis dapat berfungsi." },
+          { id: "CH", label: "Channels (Saluran)", desc: "Iklan media sosial dan brosur." },
+          { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Biaya langganan bulanan klien." },
+          { id: "SEG", label: "Customer Segments (Segmen Pelanggan)", desc: "Sekolah swasta dan UMKM." }
+        ],
+        correct: "KR",
+        explanation: "Sangat tepat! Key Resources mencakup aset fisik (alat), SDM (teknisi), intelektual (script/kode), dan finansial."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • KEY ACTIVITIES",
+        context: "Aktivitas rutin yang paling menentukan keberhasilan penyampaian nilai startup jaringan meliputi survei topologi lokasi, instalasi perkabelan terstruktur, konfigurasi keamanan firewall, dan troubleshooting berkala.",
+        prompt: "Tindakan-tindakan operasional paling penting yang harus dilakukan perusahaan tersebut masuk pada blok...",
+        options: [
+          { id: "KA", label: "Key Activities (Aktivitas Utama)", desc: "Proses inti yang wajib dijalankan perusahaan untuk menciptakan dan memberikan nilai." },
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Biaya pembelian domain dan hosting." },
+          { id: "VP", label: "Value Propositions (Proposisi Nilai)", desc: "Janji internet cepat tanpa putus." },
+          { id: "KP", label: "Key Partnerships (Kemitraan Utama)", desc: "Toko grosir komputer." }
+        ],
+        correct: "KA",
+        explanation: "Tepat! Key Activities adalah kegiatan operasional inti yang membuat seluruh kanvas model bisnis bergerak."
+      },
+      {
+        type: "choice",
+        badge: "BMC BLOCK • COST STRUCTURE",
+        context: "Dalam menjalankan bisnisnya, perusahaan mengeluarkan biaya tetap (gaji tim inti, langganan server cloud monitoring) dan biaya variabel (pembelian kabel UTP/fiber, konektor RJ45, serta bensin transport per proyek).",
+        prompt: "Seluruh rincian biaya tetap dan biaya variabel operasional perusahaan tersebut dicatat pada blok...",
+        options: [
+          { id: "CS", label: "Cost Structure (Struktur Biaya)", desc: "Semua biaya yang dikeluarkan untuk mengoperasikan model bisnis." },
+          { id: "RS", label: "Revenue Streams (Arus Pendapatan)", desc: "Uang pembayaran dari pelanggan." },
+          { id: "CR", label: "Customer Relationships (Hubungan Pelanggan)", desc: "Layanan garansi purna jual." },
+          { id: "CH", label: "Channels (Saluran)", desc: "Website portofolio perusahaan." }
+        ],
+        correct: "CS",
+        explanation: "Benar! Cost Structure merangkum seluruh komponen pengeluaran untuk menjaga kelangsungan bisnis."
+      },
+      {
+        type: "choice",
+        badge: "SINTESIS BMC • KONSISTENSI ANTAR BLOK",
+        context: "Sebuah tim menulis di blok Value Propositions bahwa mereka menawarkan 'Layanan Dukungan Teknis Darurat 24 Jam Nonstop', namun di blok Key Resources mereka hanya memiliki 1 orang teknisi yang masih bersekolah penuh dari pagi hingga sore tanpa sistem shift maupun mitra.",
+        prompt: "Evaluasi paling kritis terhadap rancangan Business Model Canvas tim tersebut adalah...",
+        options: [
+          { id: "A", label: "Terjadi ketidaksinkronan antara Value Propositions dengan Key Resources & Key Activities", desc: "Janji nilai 24 jam tidak didukung kapasitas SDM/mitra sehingga berisiko gagal memenuhi janji ke klien." },
+          { id: "B", label: "Rancangan BMC sudah sempurna dan siap langsung dijalankan", desc: "Satu orang siswa tidak mungkin menangani darurat 24 jam nonstop sambil bersekolah." },
+          { id: "C", label: "Blok Revenue Streams harus dihapus seluruhnya", desc: "Menghapus pendapatan justru membuat bisnis tidak berkelanjutan." },
+          { id: "D", label: "Masalah dapat selesai hanya dengan mengganti warna logo perusahaan", desc: "Desain logo tidak menyelesaikan kekurangan tenaga teknisi." }
+        ],
+        correct: "A",
+        explanation: "Analisis tingkat tinggi! Kekuatan BMC terletak pada keselarasan antar 9 blok: setiap janji di Value Propositions wajib ditopang oleh Key Resources, Key Activities, dan Key Partnerships yang realistis."
+      }
+    ]
+  }
+];
 
     // =========================================================================
     // 3. STATE APLIKASI & TIMER 90 MENIT
@@ -1304,7 +1724,7 @@
         }
       });
 
-      // Tambah skor jika benar (+5 poin per soal)
+      // Tambah skor jika benar (+2 poin per soal)
       const feedbackBox = document.getElementById('feedback-box');
       const feedbackIcon = document.getElementById('feedback-icon');
       const feedbackHeading = document.getElementById('feedback-heading');
@@ -1313,13 +1733,13 @@
       feedbackBox.classList.remove('hidden');
 
       if (isCorrect) {
-        gameState.levelScores[gameState.currentLevelIdx] += 5;
+        gameState.levelScores[gameState.currentLevelIdx] += 2;
         sfxCorrect();
         feedbackBox.className = 'mt-6 p-4 sm:p-5 rounded-2xl bg-emerald-950/50 border border-emerald-500/50 animate-slide-up';
         feedbackIcon.className = 'w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5';
         feedbackIcon.innerHTML = '<i class="fa-solid fa-check text-lg"></i>';
         feedbackHeading.className = 'font-display font-bold text-sm sm:text-base text-emerald-300';
-        feedbackHeading.textContent = 'Analisis Tepat! (+5 Poin PAS)';
+        feedbackHeading.textContent = 'Analisis Tepat! (+2 Poin PAS)';
       } else {
         sfxWrong();
         feedbackBox.className = 'mt-6 p-4 sm:p-5 rounded-2xl bg-rose-950/50 border border-rose-500/50 animate-slide-up';
